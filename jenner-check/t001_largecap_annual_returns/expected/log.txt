@@ -1,0 +1,41 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA largecap
+
+NOTE: Processing inline DATALINES (48 lines)
+
+NOTE: Read 48 rows from DATALINES.
+NOTE: Wrote largecap (48 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table largecap_annual created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=largecap_annual
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 48 rows from largecap_annual.
+NOTE: Wrote largecap_annual (48 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA largecap_annual
+
+
+NOTE: Read 48 rows from largecap_annual.
+NOTE: Wrote largecap_annual (48 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table largecap_bob33 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=largecap_bob33
+
+NOTE: PROC PRINT completed: 1 observations printed, 7 variables
+NOTE: PROC PRINT data=largecap_annual
+
+NOTE: PROC PRINT completed: 48 observations printed, 10 variables

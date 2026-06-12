@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T01:38:00Z",
+  "_captured_run_id": "r_019eb977a7d874c19d31967d49dc1787",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "SYMBOLGEN:  Macro variable I resolves to 2002",
+    "NOTE: PROC REG: processed 2 job(s) in batch",
+    "NOTE: PROC PRINT completed: 3 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

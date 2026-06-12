@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_capm_fourfactor_regression",
+  "source_file": "India Mutual Step-1 2017-10-08.sas",
+  "source_blob_sha": "64de93bad0b66b9c872636fd5f42562e1cf5d13a",
+  "source_commit": "5826f46",
+  "tier": "real_data",
+  "notes": "CAPM and Carhart 4-factor alpha estimation from Step-1 (Point 4, section B). PV2.largecap libname replaced with 45 annual fund-level observations (3 funds x 15 years 2002-2016). PROC REG batch models and alpha extraction via PROC TRANSPOSE preserved verbatim from source."
+}

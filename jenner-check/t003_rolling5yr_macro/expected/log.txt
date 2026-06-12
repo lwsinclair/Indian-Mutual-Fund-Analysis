@@ -1,0 +1,230 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA largecap
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: Read 21 rows from DATALINES.
+NOTE: Wrote largecap (21 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable I resolves to 2002
+SYMBOLGEN:  Macro variable I resolves to 2002
+SYMBOLGEN:  Macro variable I resolves to 2002
+SYMBOLGEN:  Macro variable I resolves to 2003
+SYMBOLGEN:  Macro variable I resolves to 2003
+SYMBOLGEN:  Macro variable I resolves to 2003
+SYMBOLGEN:  Macro variable I resolves to 2004
+SYMBOLGEN:  Macro variable I resolves to 2004
+SYMBOLGEN:  Macro variable I resolves to 2004
+NOTE: PROC SQL 
+
+NOTE: Table largecap_window created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table window_stats created.
+NOTE: PROC SQL statement used.
+NOTE: PROC REG data=largecap_window
+
+NOTE: PROC REG: processed 2 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset window_alpha written with 2 observations.
+NOTE: DATA window_alpha
+
+
+NOTE: Read 2 rows from window_alpha.
+NOTE: Wrote window_alpha (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA window_alpha
+
+
+NOTE: Read 2 rows from window_alpha.
+NOTE: Wrote window_alpha (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=window_alpha
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/work/ac6e3195-6d78-415f-91ea-6c3b6cd124f0/window_alpha.avro.
+NOTE: DATA window_alpha
+
+
+NOTE: Read 1 rows from window_alpha.
+NOTE: Wrote window_alpha (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table window_result created.
+NOTE: PROC SQL statement used.
+NOTE: DATA window_result
+
+
+NOTE: Read 1 rows from window_result.
+NOTE: Wrote window_result (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=rolling_results data=window_result
+
+NOTE: BASE data set does not exist. Creating /tmp/work/work/ac6e3195-6d78-415f-91ea-6c3b6cd124f0/rolling_results.avro with 1 observations from DATA= dataset.
+NOTE: 1 observations added to /tmp/work/work/ac6e3195-6d78-415f-91ea-6c3b6cd124f0/rolling_results.avro.
+NOTE: PROC SQL 
+
+NOTE: Table largecap_window created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table window_stats created.
+NOTE: PROC SQL statement used.
+NOTE: PROC REG data=largecap_window
+
+NOTE: PROC REG: processed 2 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset window_alpha written with 2 observations.
+NOTE: DATA window_alpha
+
+
+NOTE: Read 2 rows from window_alpha.
+NOTE: Wrote window_alpha (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA window_alpha
+
+
+NOTE: Read 2 rows from window_alpha.
+NOTE: Wrote window_alpha (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=window_alpha
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/work/ac6e3195-6d78-415f-91ea-6c3b6cd124f0/window_alpha.avro.
+NOTE: DATA window_alpha
+
+
+NOTE: Read 1 rows from window_alpha.
+NOTE: Wrote window_alpha (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table window_result created.
+NOTE: PROC SQL statement used.
+NOTE: DATA window_result
+
+
+NOTE: Read 1 rows from window_result.
+NOTE: Wrote window_result (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=rolling_results data=window_result
+
+NOTE: Appended 1 rows.
+NOTE: PROC SQL 
+
+NOTE: Table largecap_window created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table window_stats created.
+NOTE: PROC SQL statement used.
+NOTE: PROC REG data=largecap_window
+
+NOTE: PROC REG: processed 2 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset window_alpha written with 2 observations.
+NOTE: DATA window_alpha
+
+
+NOTE: Read 2 rows from window_alpha.
+NOTE: Wrote window_alpha (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA window_alpha
+
+
+NOTE: Read 2 rows from window_alpha.
+NOTE: Wrote window_alpha (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=window_alpha
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/work/ac6e3195-6d78-415f-91ea-6c3b6cd124f0/window_alpha.avro.
+NOTE: DATA window_alpha
+
+
+NOTE: Read 1 rows from window_alpha.
+NOTE: Wrote window_alpha (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table window_result created.
+NOTE: PROC SQL statement used.
+NOTE: DATA window_result
+
+
+NOTE: Read 1 rows from window_result.
+NOTE: Wrote window_result (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC APPEND base=rolling_results data=window_result
+
+NOTE: Appended 1 rows.
+NOTE: PROC PRINT data=rolling_results
+
+NOTE: PROC PRINT completed: 3 observations printed, 10 variables

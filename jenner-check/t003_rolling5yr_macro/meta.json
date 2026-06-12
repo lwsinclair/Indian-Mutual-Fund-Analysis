@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_rolling5yr_macro",
+  "source_file": "India Mutual Step-2 2017-10-08.sas",
+  "source_blob_sha": "4b8066be7a0e5e9f53a16ef7f39a68767dbc8696",
+  "source_commit": "5826f46",
+  "tier": "real_data",
+  "notes": "Rolling 5-year window macro from Step-2 (Point 4 B). %doit macro runs PROC REG across start years 2002-2004 (truncated from original 2002-2012 to fit mock data range). PV2.largecap replaced with 21 annual observations (3 funds x 7 years). All SQL, PROC REG, PROC TRANSPOSE, and PROC APPEND logic preserved verbatim."
+}

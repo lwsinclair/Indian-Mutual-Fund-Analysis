@@ -1,0 +1,7 @@
+                               Rolling 5-year Window Performance: CAPM and 4-Factor Alpha                               
+
+  Obs  NFUNDS      MEAN_RET       STD_RET  MEDIAN_RET  MIN_RET  MAX_RET  SHARPE_RATIO     CAPM_ALPHA  TSTAT_CAPM_ALPHA  YEAR
+    1       3  0.1800666667  0.0737287177       0.183    0.012    0.305  2.4422867012   -0.070194343     -0.0397569444  2006
+    2       3  0.2239333333  0.0657815287       0.221    0.118    0.341  3.4041977681  -0.0185646756     -0.0681048387  2007
+    3       3  0.0884666667  0.3060482844       0.205   -0.521    0.341  0.2890611422   0.0221242524      -0.008311828  2008
+

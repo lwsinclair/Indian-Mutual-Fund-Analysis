@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_largecap_annual_returns",
+  "source_file": "India Mutual Step-1 2017-10-08.sas",
+  "source_blob_sha": "64de93bad0b66b9c872636fd5f42562e1cf5d13a",
+  "source_commit": "5826f46",
+  "tier": "real_data",
+  "notes": "Annual returns analysis from Step-1 (Point 3, section A). PV2.largecap libname replaced with inline DATALINES mock data (4 funds x 12 months 2002). SQL aggregation and PROC SORT logic preserved verbatim; column names lowercased to match Jenner case semantics."
+}
